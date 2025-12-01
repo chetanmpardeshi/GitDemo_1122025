@@ -1,0 +1,7 @@
+##############################
+Login Reponse: [object Object]
+##############################
+Token Generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGQzZjMzY2Y2NjlkNmNiMGFlNWFkYWMiLCJ1c2VyRW1haWwiOiJjaGV0YW5tcGFyZGVzaGlAZ21haWwuY29tIiwidXNlck1vYmlsZSI6ODQ1OTM2MDg5MCwidXNlclJvbGUiOiJjdXN0b21lciIsImlhdCI6MTc2MTg5MTY4MywiZXhwIjoxNzkzNDQ5MjgzfQ.RprFxhJaxRxLK_8z5sTBxmCQLsfCKZ2oHo46HjuPLVk
+##############################
+order id is .....: 69045563f669d6cb0a37ccd3
+69045563f669d6cb0a37ccd3

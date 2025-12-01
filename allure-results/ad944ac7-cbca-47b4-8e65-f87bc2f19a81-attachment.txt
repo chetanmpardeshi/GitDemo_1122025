@@ -1,0 +1,13 @@
+ZARA COAT 3
+ADIDAS ORIGINAL
+[
+  'ZARA COAT 3',
+  'ADIDAS ORIGINAL',
+  'iphone 13 pro',
+  'Mutton-Automation',
+  'Mutton-Automation',
+  'Rest-Automation',
+  'Deepti-Laptop'
+]
+clicked at cart button
+ | 6904557cf669d6cb0a37cd1d | 

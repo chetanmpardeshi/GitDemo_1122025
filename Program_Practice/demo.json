@@ -1,0 +1,29 @@
+[
+  {
+  "name": "User1",
+  "age": 28,
+  "skills": ["JavaScript", "Playwright", "API Testing"],
+  "address": {
+    "city": "Pune",
+    "pincode": 411001
+  }
+},
+{
+  "name": "User2",
+  "age": 29,
+  "skills": ["JavaScript", "Playwright", "API Testing"],
+  "address": {
+    "city": "Pune",
+    "pincode": 411001
+  }
+},
+{
+  "name": "User3",
+  "age": 30,
+  "skills": ["JavaScript", "Playwright", "API Testing"],
+  "address": {
+    "city": "Pune",
+    "pincode": 411001
+  }
+}
+]

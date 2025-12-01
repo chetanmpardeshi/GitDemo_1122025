@@ -1,0 +1,29 @@
+{
+  "name": "playwright-mcp",
+  "version": "1.0.0",
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8585
+  },
+  "adapters": {
+    "playwright": {
+      "playwrightConfig": "playwright.config.js",
+      "projects": []
+    }
+  },
+  "mcp": {
+    "entry": "tests",
+    "testMatch": ["**/*.spec.ts", "**/*.test.ts"],
+    "reporters": ["allure", "html"]
+  },
+  {
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ]
+    }
+  }
+  }
+}

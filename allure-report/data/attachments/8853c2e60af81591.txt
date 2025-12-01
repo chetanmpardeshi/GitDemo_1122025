@@ -1,0 +1,5 @@
+ZARA COAT 3
+ADIDAS ORIGINAL
+[ 'ZARA COAT 3', 'ADIDAS ORIGINAL', 'iphone 13 pro' ]
+clicked at cart button
+ | 69045606f669d6cb0a37ce85 | 
