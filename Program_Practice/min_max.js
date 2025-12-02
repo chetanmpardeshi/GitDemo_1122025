@@ -148,3 +148,8 @@ for(let i=0; i<arr9.length; i++)
     }
 }
 console.log("Descending array: " + arr9);   
+
+//Ascending / descending order of array
+let arr11 = [3,5,2,8,6,1,4,7];
+//Ascending / descending order of array
+let arr12 = [3,5,2,8,6,1,4,7];
